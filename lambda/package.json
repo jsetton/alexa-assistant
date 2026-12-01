@@ -34,7 +34,7 @@
     "ask-sdk-core": "^2.14.0",
     "ask-sdk-model": "^1.86.0",
     "google-proto-files": "^6.0.1",
-    "i18next": "^26.4.0"
+    "i18next": "^27.2.10"
   },
   "devDependencies": {
     "prettier": "^3.9.9"
